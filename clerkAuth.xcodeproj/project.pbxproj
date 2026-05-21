@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		3A9EBDFA2FBCAEA800455810 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A9EBDDC2FBCAEA500455810 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A9EBDE32FBCAEA500455810;
+			remoteInfo = clerkAuth;
+		};
+		3A9EBE042FBCAEA800455810 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A9EBDDC2FBCAEA500455810 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A9EBDE32FBCAEA500455810;
+			remoteInfo = clerkAuth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3A9EBDE42FBCAEA500455810 /* clerkAuth.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = clerkAuth.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A9EBDF92FBCAEA800455810 /* clerkAuthTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = clerkAuthTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A9EBE032FBCAEA800455810 /* clerkAuthUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = clerkAuthUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3A9EBDE62FBCAEA500455810 /* clerkAuth */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = clerkAuth;
+			sourceTree = "<group>";
+		};
+		3A9EBDFC2FBCAEA800455810 /* clerkAuthTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = clerkAuthTests;
+			sourceTree = "<group>";
+		};
+		3A9EBE062FBCAEA800455810 /* clerkAuthUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = clerkAuthUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3A9EBDE12FBCAEA500455810 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBDF62FBCAEA800455810 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBE002FBCAEA800455810 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3A9EBDDB2FBCAEA500455810 = {
+			isa = PBXGroup;
+			children = (
+				3A9EBDE62FBCAEA500455810 /* clerkAuth */,
+				3A9EBDFC2FBCAEA800455810 /* clerkAuthTests */,
+				3A9EBE062FBCAEA800455810 /* clerkAuthUITests */,
+				3A9EBDE52FBCAEA500455810 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3A9EBDE52FBCAEA500455810 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3A9EBDE42FBCAEA500455810 /* clerkAuth.app */,
+				3A9EBDF92FBCAEA800455810 /* clerkAuthTests.xctest */,
+				3A9EBE032FBCAEA800455810 /* clerkAuthUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A9EBDE32FBCAEA500455810 /* clerkAuth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A9EBE0D2FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuth" */;
+			buildPhases = (
+				3A9EBDE02FBCAEA500455810 /* Sources */,
+				3A9EBDE12FBCAEA500455810 /* Frameworks */,
+				3A9EBDE22FBCAEA500455810 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3A9EBDE62FBCAEA500455810 /* clerkAuth */,
+			);
+			name = clerkAuth;
+			packageProductDependencies = (
+			);
+			productName = clerkAuth;
+			productReference = 3A9EBDE42FBCAEA500455810 /* clerkAuth.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3A9EBDF82FBCAEA800455810 /* clerkAuthTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A9EBE102FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuthTests" */;
+			buildPhases = (
+				3A9EBDF52FBCAEA800455810 /* Sources */,
+				3A9EBDF62FBCAEA800455810 /* Frameworks */,
+				3A9EBDF72FBCAEA800455810 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A9EBDFB2FBCAEA800455810 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A9EBDFC2FBCAEA800455810 /* clerkAuthTests */,
+			);
+			name = clerkAuthTests;
+			packageProductDependencies = (
+			);
+			productName = clerkAuthTests;
+			productReference = 3A9EBDF92FBCAEA800455810 /* clerkAuthTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3A9EBE022FBCAEA800455810 /* clerkAuthUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A9EBE132FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuthUITests" */;
+			buildPhases = (
+				3A9EBDFF2FBCAEA800455810 /* Sources */,
+				3A9EBE002FBCAEA800455810 /* Frameworks */,
+				3A9EBE012FBCAEA800455810 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A9EBE052FBCAEA800455810 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3A9EBE062FBCAEA800455810 /* clerkAuthUITests */,
+			);
+			name = clerkAuthUITests;
+			packageProductDependencies = (
+			);
+			productName = clerkAuthUITests;
+			productReference = 3A9EBE032FBCAEA800455810 /* clerkAuthUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3A9EBDDC2FBCAEA500455810 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					3A9EBDE32FBCAEA500455810 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					3A9EBDF82FBCAEA800455810 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3A9EBDE32FBCAEA500455810;
+					};
+					3A9EBE022FBCAEA800455810 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 3A9EBDE32FBCAEA500455810;
+					};
+				};
+			};
+			buildConfigurationList = 3A9EBDDF2FBCAEA500455810 /* Build configuration list for PBXProject "clerkAuth" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3A9EBDDB2FBCAEA500455810;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3A9EBDE52FBCAEA500455810 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A9EBDE32FBCAEA500455810 /* clerkAuth */,
+				3A9EBDF82FBCAEA800455810 /* clerkAuthTests */,
+				3A9EBE022FBCAEA800455810 /* clerkAuthUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3A9EBDE22FBCAEA500455810 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBDF72FBCAEA800455810 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBE012FBCAEA800455810 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3A9EBDE02FBCAEA500455810 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBDF52FBCAEA800455810 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A9EBDFF2FBCAEA800455810 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3A9EBDFB2FBCAEA800455810 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A9EBDE32FBCAEA500455810 /* clerkAuth */;
+			targetProxy = 3A9EBDFA2FBCAEA800455810 /* PBXContainerItemProxy */;
+		};
+		3A9EBE052FBCAEA800455810 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3A9EBDE32FBCAEA500455810 /* clerkAuth */;
+			targetProxy = 3A9EBE042FBCAEA800455810 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3A9EBE0B2FBCAEA800455810 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3A9EBE0C2FBCAEA800455810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3A9EBE0E2FBCAEA800455810 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"clerkAuth/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuth;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3A9EBE0F2FBCAEA800455810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"clerkAuth/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuth;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3A9EBE112FBCAEA800455810 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/clerkAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/clerkAuth";
+			};
+			name = Debug;
+		};
+		3A9EBE122FBCAEA800455810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuthTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/clerkAuth.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/clerkAuth";
+			};
+			name = Release;
+		};
+		3A9EBE142FBCAEA800455810 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = clerkAuth;
+			};
+			name = Debug;
+		};
+		3A9EBE152FBCAEA800455810 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.karivaradhan.clerkAuthUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = clerkAuth;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A9EBDDF2FBCAEA500455810 /* Build configuration list for PBXProject "clerkAuth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A9EBE0B2FBCAEA800455810 /* Debug */,
+				3A9EBE0C2FBCAEA800455810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A9EBE0D2FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A9EBE0E2FBCAEA800455810 /* Debug */,
+				3A9EBE0F2FBCAEA800455810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A9EBE102FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuthTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A9EBE112FBCAEA800455810 /* Debug */,
+				3A9EBE122FBCAEA800455810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3A9EBE132FBCAEA800455810 /* Build configuration list for PBXNativeTarget "clerkAuthUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A9EBE142FBCAEA800455810 /* Debug */,
+				3A9EBE152FBCAEA800455810 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3A9EBDDC2FBCAEA500455810 /* Project object */;
+}
